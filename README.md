@@ -1137,7 +1137,6 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Fairness & Bias Mitigation
 
-- [AI Fairness 360](https://github.com/Trusted-AI/AIF360) - Comprehensive toolkit for detecting, understanding, and mitigating unwanted algorithmic bias in datasets and ML models. ![GitHub stars](https://img.shields.io/github/stars/Trusted-AI/AIF360?style=social)
 - [Fairlearn](https://github.com/fairlearn/fairlearn) - Python package to assess and improve fairness of machine learning models. Provides metrics for disparity assessment and algorithms for unfairness mitigation with scikit-learn integration. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/fairlearn/fairlearn?style=social)
 
 #### Adversarial & Red-teaming Tools
